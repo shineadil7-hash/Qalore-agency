@@ -1,0 +1,8 @@
+{
+  "name": "Qalore - Digital Excellence",
+  "description": "A high-end software agency landing page featuring premium design, smooth animations, and AI-powered project consulting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
